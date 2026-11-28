@@ -11,6 +11,7 @@ import { ChatView } from './components/ChatView';
 import { EmergencyDirectoryView } from './components/EmergencyDirectoryView';
 import { PatientGuideView } from './components/PatientGuideView';
 import { AppearanceModal } from './components/AppearanceModal';
+import { ShortcutsModal } from './components/ShortcutsModal';
 import { OnboardingGuideModal } from './components/OnboardingGuideModal';
 import { InteractiveGuidedTour } from './components/InteractiveGuidedTour';
 import { ShortcutTooltip } from './components/ShortcutTooltip';
@@ -68,6 +69,7 @@ export default function App() {
   const [isStreaming, setIsStreaming] = useState(false);
   const isLoading = Boolean(currentSessionId && pendingSessionIds.has(currentSessionId));
   const [isAppearanceModalOpen, setIsAppearanceModalOpen] = useState(false);
+  const [isShortcutsModalOpen, setIsShortcutsModalOpen] = useState(false);
   const [isTipsModalOpen, setIsTipsModalOpen] = useState(false);
   const [isGuidedTourOpen, setIsGuidedTourOpen] = useState<boolean>(() => {
     try {
@@ -1123,7 +1125,8 @@ export default function App() {
         handleTogglePinSession(activeId);
       }
     },
-    hasModalOpen: isAppearanceModalOpen || isTipsModalOpen || isGuidedTourOpen,
+    hasModalOpen:
+      isAppearanceModalOpen || isShortcutsModalOpen || isTipsModalOpen || isGuidedTourOpen,
   };
 
   useEffect(() => {
@@ -1234,6 +1237,7 @@ export default function App() {
           lang={lang}
           toggleLang={toggleLang}
           openAppearanceModal={() => setIsAppearanceModalOpen(true)}
+          openShortcutsModal={() => setIsShortcutsModalOpen(true)}
           isDark={pageTheme === 'dark'}
           toggleTheme={toggleTheme}
           isSidebarOpen={isSidebarOpen}
@@ -1399,6 +1403,12 @@ export default function App() {
         setSimpleMode={setSimpleMode}
       />
 
+      <ShortcutsModal
+        isOpen={isShortcutsModalOpen}
+        onClose={() => setIsShortcutsModalOpen(false)}
+        lang={lang}
+      />
+
       <OnboardingGuideModal
         isOpen={isTipsModalOpen}
         onClose={() => setIsTipsModalOpen(false)}
@@ -1412,7 +1422,13 @@ export default function App() {
       />
 
       <InteractiveGuidedTour
-        isOpen={isGuidedTourOpen && activeTab === 'chat' && !isTipsModalOpen && !isAppearanceModalOpen}
+        isOpen={
+          isGuidedTourOpen &&
+          activeTab === 'chat' &&
+          !isTipsModalOpen &&
+          !isAppearanceModalOpen &&
+          !isShortcutsModalOpen
+        }
         stepIndex={guidedTourStep}
         onStepChange={(next) => setGuidedTourStep(next)}
         onComplete={markGuidedTourDone}
