@@ -344,7 +344,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     }
                   }}
                   placeholder={isAr ? 'ابحث في المحادثات...' : 'Search past chats...'}
-                  className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-xs py-1.5 ps-8 pe-7 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 focus:outline-hidden focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-colors"
+                  className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-xs py-1.5 ps-8 pe-7 text-slate-800 dark:text-slate-100 placeholder:text-zinc-500 focus:outline-hidden focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-colors"
                 />
                 {sidebarSearchQuery && (
                   <button
