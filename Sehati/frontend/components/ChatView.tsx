@@ -1465,7 +1465,7 @@ export const ChatView: React.FC<ChatViewProps> = ({
                       value={inputText}
                       onChange={(e) => updateInputText(e.target.value)}
                       placeholder={isAr ? 'اسأل صحتي' : 'Ask Sehati'}
-                      className="flex-1 w-full bg-transparent border-0 text-base sm:text-lg focus:outline-hidden text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 px-1"
+                      className="flex-1 w-full bg-transparent border-0 text-base sm:text-lg focus:outline-hidden text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-500 px-1"
                     />
                   </ShortcutTooltip>
 
