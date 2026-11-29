@@ -1629,7 +1629,7 @@ export const ChatView: React.FC<ChatViewProps> = ({
                         ? 'اسأل صحتي...'
                         : 'Ask Sehati...'
                     }
-                    className="flex-1 w-full bg-transparent border-0 resize-none text-[0.9375rem] sm:text-base focus:outline-hidden text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 px-3 py-1.5 max-h-32"
+                    className="flex-1 w-full bg-transparent border-0 resize-none text-[0.9375rem] sm:text-base focus:outline-hidden text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-500 px-3 py-1.5 max-h-32"
                   />
                 </ShortcutTooltip>
 
