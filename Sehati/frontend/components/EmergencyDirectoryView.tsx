@@ -799,7 +799,7 @@ export const EmergencyDirectoryView: React.FC<EmergencyDirectoryViewProps> = Rea
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={isAr ? 'ابحث عن دولة أو رقم...' : 'Search country or number...'}
-                className="w-full text-xs sm:text-sm py-2.5 ps-10 pe-4 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/70 text-slate-900 dark:text-white placeholder:text-slate-400 shadow-[inset_0_2px_4px_rgba(15,23,42,0.05)] focus:outline-hidden focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 transition-all"
+                className="w-full text-xs sm:text-sm py-2.5 ps-10 pe-4 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/70 text-slate-900 dark:text-white placeholder:text-zinc-500 shadow-[inset_0_2px_4px_rgba(15,23,42,0.05)] focus:outline-hidden focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 transition-all"
               />
             </div>
           </div>
