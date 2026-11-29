@@ -143,7 +143,7 @@ export const OnboardingGuideModal: React.FC<OnboardingGuideModalProps> = ({
         return (
           <div className="rounded-xl bg-slate-50 dark:bg-zinc-950/60 border border-slate-200/80 dark:border-zinc-800 p-3.5 space-y-2.5">
             <div className="w-full flex items-center gap-2 bg-white dark:bg-[#1e1e1e] px-3.5 py-2.5 rounded-full border-2 border-emerald-500/55 ring-4 ring-emerald-500/10">
-              <span className="flex-1 text-xs sm:text-sm text-zinc-400 truncate select-none">
+              <span className="flex-1 text-xs sm:text-sm text-zinc-500 truncate select-none">
                 {isAr ? 'اسأل صحتي...' : 'Ask Sehati...'}
               </span>
               <span
@@ -207,7 +207,7 @@ export const OnboardingGuideModal: React.FC<OnboardingGuideModalProps> = ({
             </div>
 
             <div className="w-full flex items-center gap-2 bg-white dark:bg-[#1e1e1e] px-3.5 py-2 rounded-full border border-emerald-500/30">
-              <span className="flex-1 text-xs text-zinc-400 truncate select-none">
+              <span className="flex-1 text-xs text-zinc-500 truncate select-none">
                 {isAr ? 'اسأل صحتي...' : 'Ask Sehati...'}
               </span>
               <Loader2 className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 animate-spin shrink-0" />
